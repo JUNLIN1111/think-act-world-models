@@ -1,0 +1,102 @@
+{
+  "task": "build_tower",
+  "requested_model": "gpt-6.2-astra",
+  "interface": "Codex CLI; native tools disabled",
+  "reasoning_effort": "low",
+  "scope": "Fresh two-task pilot; three generation repeats on shared data",
+  "evidence_counts": [
+    1,
+    2,
+    4
+  ],
+  "repeats": 3,
+  "max_refinements": 8,
+  "python_calls_per_version_max": 3,
+  "llm_calls_per_version_max": 4,
+  "object_truth_in_prompts": false,
+  "test_outcomes_in_prompts": false,
+  "horizon_steps": 409,
+  "dt_s": 0.04,
+  "query_steps_by_episode": {
+    "layout_013": [
+      25,
+      75,
+      102,
+      150,
+      204,
+      300,
+      307,
+      409
+    ],
+    "layout_014": [
+      25,
+      75,
+      102,
+      150,
+      204,
+      300,
+      307,
+      409
+    ],
+    "layout_015": [
+      25,
+      75,
+      102,
+      150,
+      204,
+      300,
+      307,
+      409
+    ],
+    "layout_016": [
+      25,
+      75,
+      102,
+      150,
+      204,
+      300,
+      307,
+      409
+    ],
+    "layout_017": [
+      25,
+      75,
+      150,
+      300,
+      409
+    ],
+    "layout_018": [
+      25,
+      75,
+      150,
+      300,
+      409
+    ],
+    "layout_019": [
+      25,
+      75,
+      150,
+      300,
+      409
+    ],
+    "layout_020": [
+      25,
+      75,
+      150,
+      300,
+      409
+    ]
+  },
+  "test_count": 4,
+  "test_extraction_cost": "separate from model construction/refinement",
+  "metrics": [
+    "mean 3D Euclidean position error cm",
+    "moving-object position error cm",
+    "initial error cm",
+    "displacement error cm",
+    "stationary baseline cm"
+  ],
+  "invalid_outputs": "retain and report; no operator physics repair",
+  "retention": "last submitted candidate; all versions saved",
+  "repeats_are": "Independent model generations; not independent environment datasets"
+}

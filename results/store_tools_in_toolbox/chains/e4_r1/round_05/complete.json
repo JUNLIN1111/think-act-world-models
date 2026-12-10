@@ -1,0 +1,8 @@
+{
+  "version": 5,
+  "valid": true,
+  "tool_calls": 0,
+  "protocol_valid": true,
+  "submission_sha256": "749748de098550d05f6208a20448e2eeb0bbd8825a637b6ca5d94538bc4fa2f9",
+  "execution_sha256": "e96bb99b885bb311c65892ea705c715f501abd7e8e14228f71a4207b0a7a3085"
+}

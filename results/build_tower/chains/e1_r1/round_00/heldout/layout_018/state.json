@@ -1,0 +1,98 @@
+{
+  "objects": {
+    "long_board": [
+      0.0,
+      -0.2,
+      0.769
+    ],
+    "short_board": [
+      0.0,
+      -0.302,
+      0.769
+    ],
+    "brown_block": [
+      0.393,
+      -0.137,
+      0.77
+    ],
+    "green_block": [
+      -0.302,
+      -0.06,
+      0.779
+    ],
+    "white_left_far": [
+      -0.366,
+      0.009,
+      0.778
+    ],
+    "white_left_near": [
+      -0.399,
+      -0.123,
+      0.778
+    ],
+    "white_right_far": [
+      0.304,
+      -0.023,
+      0.778
+    ],
+    "white_right_near": [
+      0.238,
+      -0.069,
+      0.778
+    ]
+  },
+  "yaw": {
+    "long_board": 0.0,
+    "short_board": 0.0,
+    "brown_block": 0.02,
+    "green_block": 0.08,
+    "white_left_far": -0.27,
+    "white_left_near": -0.36,
+    "white_right_far": 0.14,
+    "white_right_near": 0.11
+  },
+  "vz": {
+    "long_board": 0.0,
+    "short_board": 0.0,
+    "brown_block": 0.0,
+    "green_block": 0.0,
+    "white_left_far": 0.0,
+    "white_left_near": 0.0,
+    "white_right_far": 0.0,
+    "white_right_near": 0.0
+  },
+  "hands": {
+    "left": {
+      "held": "",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "opening": 1.0,
+      "age": 0
+    },
+    "right": {
+      "held": "",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "opening": 1.0,
+      "age": 0
+    }
+  }
+}

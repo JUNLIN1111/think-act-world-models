@@ -1,0 +1,2 @@
+# Preserve archived bytes so provenance hashes also match after cloning.
+* -text
